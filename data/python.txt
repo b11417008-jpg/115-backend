@@ -1,0 +1,5 @@
+Python 是一種容易學習的程式語言。
+Python 可以用於人工智慧與資料分析。
+Python 可以透過 requests 套件呼叫 API。
+JSON 是一種常用的資料交換格式。
+GitHub 可以用來管理程式碼。
